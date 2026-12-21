@@ -1,0 +1,14 @@
+{
+  "cohort.npz": "d9a332f14f37cedabb5b18e80f0437805ffde7e7bea89e89f3f4625d9a4dfb95",
+  "fold_1/encoder.pt": "39c001f5d09bf3b1d3a197c13ba02a0ab043b6b6079ea3f273218dd6abb4d899",
+  "fold_1/model.pt": "f0ae73eb2abf28e14dec55f40790370e61b7e7f080ccd103e908e4d8746f85de",
+  "fold_2/encoder.pt": "49e9d123d7e6fa6845eb94f01c7f0f48d87f37b5c12c8f18f26e0afed5c70cad",
+  "fold_2/model.pt": "3b7e794162a906b2933471bbdfb421cee92a530985fb71fdfafd4d12cbede05c",
+  "fold_3/encoder.pt": "458d5c3e955aee3867d16203d898cc74dca101d1eda58f83f1d9671a355e7df1",
+  "fold_3/model.pt": "b2cbccd81d775ee2e8bbc90c896051bb382f253e9ba1ce51eb07f2b4b1fda60e",
+  "fold_4/encoder.pt": "1e2368f73922e175d452664a42236009f28f3d80c1ebbee2fbe53221f86a6329",
+  "fold_4/model.pt": "38cb5c0cf8ae6ff72f452e620dbb9ed6d9a917811c1730756e4eff4584cee427",
+  "fold_5/encoder.pt": "5acba0ce9a6227d1632dc61f8a1f96402e04a86ac04f6b75920b836390c02ca3",
+  "fold_5/model.pt": "e60d5b62dd99d0464183ca0c0db4fc7780d8445de242af4eaf8c229c5ad031ed",
+  "reference.csv": "8cd507f384b1b27f6559274ff1871744859485b2165e6c63eb6c2401486edd7b"
+}
